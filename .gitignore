@@ -1,0 +1,9 @@
+﻿.env
+*.env
+hr_screening/backend/.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+uploads/
